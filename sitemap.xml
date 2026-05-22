@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+   
+   <!-- Core Pages -->
+   <url>
+      <loc>https://www.scaleupit.com/</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>1.0</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/services.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/about.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/portfolio.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/packages.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/contact.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.9</priority>
+   </url>
+
+   <!-- Service Specific Pages -->
+   <url>
+      <loc>https://www.scaleupit.com/web-development.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/ai-solutions.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/digital-marketing.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.9</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/whatsapp-automation.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/wp-optimization.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/design.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/content-creation.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+
+   <!-- Utility / B2B Pages -->
+   <url>
+      <loc>https://www.scaleupit.com/partners.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/careers.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   
+   <!-- Legal Pages -->
+   <url>
+      <loc>https://www.scaleupit.com/privacy.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.3</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/terms.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.3</priority>
+   </url>
+   <url>
+      <loc>https://www.scaleupit.com/refund.html</loc>
+      <lastmod>2026-04-13</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.3</priority>
+   </url>
+
+</urlset>

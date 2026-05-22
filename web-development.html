@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Web App Development | React & Next.js | ScaleUp IT</title>
+    <meta name="description"
+        content="We build scalable, lightning-fast web applications and enterprise SaaS dashboards. Custom-coded architectures using React.js, Next.js, and Headless setups.">
+    <link rel="canonical" href="https://scaleupit.com/web-development.html">
+    <meta property="og:title" content="Enterprise Web Development & Custom Web Apps - ScaleUp IT Solutions">
+    <meta property="og:description"
+        content="We build scalable, lightning-fast, and lead-generating web solutions using modern frameworks.">
+    <meta property="og:image" content="https://scaleupit.com/images/hero_bg.png">
+    <meta property="og:url" content="https://scaleupit.com/web-development.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Service",
+  "serviceType": "Web Application Development",
+  "provider": {
+    "@type": "Organization",
+    "name": "ScaleUp IT Solutions"
+  },
+  "description": "Custom-coded architectures using React.js, Next.js, and Headless setups to build scalable, lightning-fast web applications.",
+  "areaServed": {
+    "@type": "GeoCircle",
+    "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": "23.0225",
+      "longitude": "72.5714"
+    },
+    "geoRadius": "5000000"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Web Development Tiers",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lead Gen Website"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "INR",
+          "price": "15000"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Headless E-Commerce"
+        }
+      }
+    ]
+  }
+}
+</script>
+</head>
+
+<body
+    class="bg-gray-50 text-gray-800 font-sans transition-colors duration-300 leading-relaxed flex flex-col min-h-screen">
+
+    <header
+        class="bg-white/95 backdrop-blur-md text-gray-900 py-4 sticky top-0 z-50 border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="header-wrap max-w-7xl mx-auto px-5 flex items-center justify-between">
+
+            <a href="index.html" class="flex-shrink-0">
+                <img src="images/logo.png" alt="ScaleUp IT Logo" class="h-10 md:h-12 w-auto object-contain">
+            </a>
+
+            <input type="checkbox" id="menuToggle" class="sr-only">
+
+            <nav
+                class="site-nav lg:flex items-start lg:items-center lg:gap-4 xl:gap-6 font-medium text-sm ml-auto mr-8">
+                <a href="about.html" class="nav-link hover:text-brand-orange transition-colors">About Us</a>
+                <a href="portfolio.html" class="nav-link hover:text-brand-orange transition-colors">Portfolio</a>
+
+                <div class="dropdown group relative w-full lg:w-auto">
+                    <a href="services.html"
+                        class="nav-link flex items-center gap-1 hover:text-brand-orange transition-colors">
+                        Services
+                        <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </a>
+
+                    <div
+                        class="dropdown-menu absolute top-full left-0 pt-4 hidden group-hover:block w-full lg:w-80 z-50">
+                        <div
+                            class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 flex flex-col gap-1 text-slate-700 w-full">
+
+                            <a href="web-development.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Website Development & Web Apps
+                            </a>
+
+                            <a href="digital-marketing.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Algorithmic SEO & Ads
+                            </a>
+
+                            <a href="ai-solutions.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 bg-orange-50/30 rounded-lg transition-colors flex items-center justify-between text-brand-orange font-semibold">
+                                AI Strategy & Orchestration
+                                <span
+                                    class="text-[9px] bg-brand-orange/10 border border-brand-orange/20 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                            </a>
+
+                            <a href="whatsapp-automation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WhatsApp AI Automation
+                            </a>
+
+                            <a href="design.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Premium UI/UX Branding
+                            </a>
+
+                            <a href="content-creation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Video & Content Creation
+                            </a>
+
+                            <a href="wp-optimization.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WP Velocity Optimization
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <a href="packages.html" class="nav-link hover:text-brand-orange transition-colors">Pricing</a>
+                <a href="partners.html" class="nav-link hover:text-brand-orange transition-colors">Partners</a>
+                <a href="careers.html"
+                    class="nav-link flex items-center gap-1.5 hover:text-brand-orange transition-colors">
+                    Careers <span
+                        class="bg-green-100 text-green-700 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase tracking-tighter">HIRE</span>
+                </a>
+                <a href="contact.html" class="nav-link hover:text-brand-orange transition-colors">Contact Us</a>
+
+                <a href="contact.html"
+                    class="lg:hidden w-full bg-brand-orange text-white text-center py-4 rounded-xl font-bold mt-4">
+                    Book Strategy Call
+                </a>
+            </nav>
+
+            <div class="header-controls flex items-center gap-4 flex-shrink-0">
+                <a href="contact.html"
+                    class="header-cta hidden md:inline-block bg-brand-orange text-white px-6 py-2.5 rounded-xl font-bold hover:bg-orange-600 transition-all shadow-md">
+                    Book Strategy Call
+                </a>
+                <label for="menuToggle"
+                    class="hamburger-icon text-gray-900 text-3xl cursor-pointer lg:hidden block p-2">
+                    ☰
+                </label>
+            </div>
+
+        </div>
+    </header>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-brand-navy"
+        style="background-image: url('./images/web-development-inner.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+            <div
+                class="inline-flex items-center justify-center gap-2 bg-white/10 text-white border border-white/20 px-4 sm:px-5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold mb-6 shadow-md uppercase tracking-widest backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                Custom Software Engineering
+            </div>
+
+            <h1
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                Scalable Websites & <br class="block sm:hidden"> Custom Web Apps
+            </h1>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-0 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                From foundational business sites to complex, data-heavy React and Next.js applications. We build
+                lightning-fast, highly scalable web solutions engineered strictly by Senior Tech Leads.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20 px-5 max-w-7xl mx-auto -mt-8 sm:-mt-10 relative z-20">
+        <div
+            class="bg-white rounded-3xl shadow-xl border border-gray-100 p-6 sm:p-8 md:p-12 overflow-hidden relative group">
+            <div
+                class="absolute top-0 right-0 w-40 h-40 sm:w-64 sm:h-64 bg-brand-orange/5 rounded-full blur-3xl -z-10 group-hover:scale-150 transition-transform duration-700">
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-12 items-center relative z-10">
+                <div class="space-y-5 sm:space-y-6">
+                    <p class="text-brand-orange font-bold uppercase tracking-widest text-[10px] sm:text-xs">The ScaleUp
+                        IT Architecture</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight">We Build
+                        Assets, <br class="hidden sm:block">Not Just Web Pages.</h2>
+
+                    <div class="space-y-4">
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            A slow, generic template website is a massive business liability. It signals low authority,
+                            damages your brand reputation, and actively repels high-ticket potential customers within
+                            the first 3 seconds.
+                        </p>
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            We discard bloated visual builders. Instead, we deploy <strong>custom-coded, decoupled
+                                architectures</strong> that adhere to strict Google Core Web Vitals. This ensures
+                            sub-second DOM rendering, flawless responsive behavior, and an intuitive UI/UX that
+                            aggressively funnels traffic to conversion points.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 flex gap-6 sm:gap-8 border-t border-gray-100">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-1">99+</div>
+                            <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-widest font-bold">
+                                Lighthouse Score</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-1">&lt;1.2s</div>
+                            <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-widest font-bold">
+                                Largest Contentful Paint</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-1">0%</div>
+                            <div class="text-[10px] sm:text-xs text-gray-500 uppercase tracking-widest font-bold">
+                                Template Bloat</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mt-8 lg:mt-0">
+                    <div
+                        class="bg-gray-50 rounded-2xl p-5 sm:p-6 border border-gray-100 hover:border-brand-orange/30 transition-colors">
+                        <div class="text-2xl sm:text-3xl mb-3 sm:mb-4">🚀</div>
+                        <h4 class="font-bold text-gray-900 mb-1.5 sm:mb-2 text-sm sm:text-base">Cloud-Native Edge</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Deployed on global edge
+                            networks (Vercel/AWS) for maximum uptime and zero-latency routing worldwide.</p>
+                    </div>
+                    <div
+                        class="bg-gray-50 rounded-2xl p-5 sm:p-6 border border-gray-100 hover:border-brand-orange/30 transition-colors">
+                        <div class="text-2xl sm:text-3xl mb-3 sm:mb-4">🛡️</div>
+                        <h4 class="font-bold text-gray-900 mb-1.5 sm:mb-2 text-sm sm:text-base">Enterprise Security</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Hard-coded JWT
+                            authentication, CSRF/XSS protection layers, and parameterized DB queries.</p>
+                    </div>
+                    <div
+                        class="bg-gray-50 rounded-2xl p-5 sm:p-6 border border-gray-100 hover:border-brand-orange/30 transition-colors">
+                        <div class="text-2xl sm:text-3xl mb-3 sm:mb-4">📱</div>
+                        <h4 class="font-bold text-gray-900 mb-1.5 sm:mb-2 text-sm sm:text-base">Mobile-First Logic</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Engineered primarily for
+                            mobile interaction states, ensuring fluid touch targets and swipe gestures.</p>
+                    </div>
+                    <div
+                        class="bg-gray-50 rounded-2xl p-5 sm:p-6 border border-gray-100 hover:border-brand-orange/30 transition-colors">
+                        <div class="text-2xl sm:text-3xl mb-3 sm:mb-4">🔌</div>
+                        <h4 class="font-bold text-gray-900 mb-1.5 sm:mb-2 text-sm sm:text-base">Headless Integrations
+                        </h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Seamlessly connect
+                            frontend UIs with complex CRM APIs, ERPs, and headless CMS backends.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-stack" class="py-16 sm:py-24 bg-brand-gray border-y border-gray-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 text-center">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-4 tracking-tight">
+                The Modern Tech Stack</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed font-light mb-12 sm:mb-16">We
+                leverage the exact same technologies used by Netflix, Stripe, and Meta to construct high-performance
+                digital infrastructure.</p>
+
+            <div class="flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-8">
+                <div
+                    class="bg-white p-5 sm:p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center justify-center w-28 h-28 sm:w-36 sm:h-36 hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14 text-[#61DAFB] mb-2 sm:mb-3" viewBox="0 0 118 103"
+                        fill="none">
+                        <path
+                            d="M59 103c-23-44.5-35-71.5-35-71.5C22 28.5 20.3 27 18 26.5c-4.8-1-10.7 2-13.8 6.5C1 37.5 0 43.4 0 50.8c0 7.4 1 13.3 4.2 17.8 3.1 4.5 9 7.5 13.8 6.5 2.3-.5 4-2 6-5 0 0 12-27 35-71.5 23 44.5 35 71.5 35 71.5 2 3 3.7 4.5 6 5 4.8 1 10.7-2 13.8-6.5C117 64.1 118 58.2 118 50.8c0-7.4-1-13.3-4.2-17.8-3.1-4.5-9-7.5-13.8-6.5-2.3.5-4 2-6 5 0 0-12 27-35 71.5z"
+                            fill="currentColor" />
+                        <circle cx="59" cy="51.5" r="10.5" fill="currentColor" />
+                    </svg>
+                    <span class="font-bold text-gray-700 text-xs sm:text-sm">React.js</span>
+                </div>
+                <div
+                    class="bg-white p-5 sm:p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center justify-center w-28 h-28 sm:w-36 sm:h-36 hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14 text-[#DD0031] mb-2 sm:mb-3" viewBox="0 0 250 250"
+                        fill="none">
+                        <path d="M125 30L31.9 63.2L46.1 186.3L125 230L203.9 186.3L218.1 63.2L125 30Z"
+                            fill="currentColor" />
+                        <path d="M125 30V230L203.9 186.3L218.1 63.2L125 30Z" fill="#C3002F" />
+                        <path
+                            d="M125 52.1L66.8 182.6H88L100.8 152H149.2L162 182.6H183.2L125 52.1ZM125 80.3L142 122H108L125 80.3Z"
+                            fill="#FFF" />
+                    </svg>
+                    <span class="font-bold text-gray-700 text-xs sm:text-sm">Angular</span>
+                </div>
+                <div
+                    class="bg-white p-5 sm:p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center justify-center w-28 h-28 sm:w-36 sm:h-36 hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14 text-black mb-2 sm:mb-3" viewBox="0 0 180 180" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M90 180c49.706 0 90-40.294 90-90S139.706 0 90 0 0 40.294 0 90s40.294 90 90 90zm-14.88-51.656h-11.2V62.4h12.56l38.864 54.496V62.4h10.96v66.304h-12.016L86.08 73.184v55.16z"
+                            fill="currentColor" />
+                    </svg>
+                    <span class="font-bold text-gray-700 text-xs sm:text-sm">Next.js</span>
+                </div>
+                <div
+                    class="bg-white p-5 sm:p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center justify-center w-28 h-28 sm:w-36 sm:h-36 hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14 text-[#339933] mb-2 sm:mb-3" viewBox="0 0 128 128"
+                        fill="none">
+                        <path
+                            d="M63.854 115.111l43.208-25.076V40.295L63.854 15.22l-43.21 25.075v49.74l43.21 25.076zm.146 12.889c-1.397 0-2.814-.383-4.04-1.07l-51.135-29.62A8.172 8.172 0 014.8 90.288V40.32c0-2.923 1.585-5.617 4.025-7.05L59.96 3.65a8.214 8.214 0 018.08 0l51.137 29.62a8.17 8.17 0 014.024 7.05v49.967c0 2.923-1.585 5.617-4.025 7.05L68.04 126.93c-1.226.688-2.643 1.07-4.04 1.07z"
+                            fill="currentColor" />
+                        <path
+                            d="M57.647 88.083v-35.43c0-3.69 1.488-5.358 5.176-5.358 3.528 0 5.132 1.625 5.132 5.313v35.474h8.337V52.128c0-8.31-4.463-12.75-12.753-12.75-5.918 0-10.22 2.766-12.332 7.82l-.463-6.93h-7.234v47.815h8.136z"
+                            fill="currentColor" />
+                    </svg>
+                    <span class="font-bold text-gray-700 text-xs sm:text-sm">Node.js</span>
+                </div>
+                <div
+                    class="bg-white p-5 sm:p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col items-center justify-center w-28 h-28 sm:w-36 sm:h-36 hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-10 h-10 sm:w-14 sm:h-14 text-[#06B6D4] mb-2 sm:mb-3" viewBox="0 0 100 60" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M26.946 32.553c-1.396-6.621 1.76-13.411 7.732-16.634 3.238-1.745 7.235-2.025 10.606-.743L37.025 21.05c-1.56.59-2.736 2.05-2.923 3.64-.188 1.589.658 3.23 2.11 4.08 1.452.85 3.328.791 4.67-.14l20.45-14.15C65.578 1.637 72.483-1.077 79.475.33c6.993 1.408 12.635 6.643 14.542 13.493 1.908 6.85-1.127 14.072-7.824 18.618l-15.084 10.42c-2.456 1.7-5.594 2.213-8.315 1.36-2.721-.853-5.006-2.943-6.056-5.539L64.248 35.61c.427 1.492 1.411 2.766 2.748 3.559 1.336.792 3.011 1.052 4.51.7L82.164 28.3c3.485-.823 6.133-3.417 6.877-6.735.744-3.318-.616-6.84-3.53-8.966-2.913-2.126-6.843-2.316-10.2-.49L54.77 26.33c-3.132 1.7-5.352 4.606-6.191 8.106-.84 3.5 0 7.202 2.344 10.327l6.837-5.918c-.47 1.464-.32 3.088.423 4.417.742 1.33 2.1 2.33 3.69 2.72 1.59.39 3.298.115 4.646-.744l11.47-7.3c-2.822 5.097-7.935 8.528-13.882 9.317-5.946.789-11.96-1.01-16.326-4.88-4.367-3.87-6.525-9.67-5.855-15.17l-15.083 10.43c-3.42 2.364-7.79 3.161-11.83.216-4.04-2.946-6.28-7.925-6.064-13.486l6.834 8.789z"
+                            fill="currentColor" />
+                    </svg>
+                    <span class="font-bold text-gray-700 text-xs sm:text-sm">Tailwind</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20 px-5 max-w-7xl mx-auto">
+        <div class="text-center mb-12 sm:mb-16">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-4 tracking-tight">
+                Architecture & Pricing Tiers</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed font-light">Customized logic,
+                precise coding, and fully transparent investment frameworks. No hidden retainer fees.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+
+            <div
+                class="bg-white rounded-3xl border border-gray-200 p-6 sm:p-8 hover:-translate-y-2 hover:shadow-xl hover:border-brand-orange/30 transition-all duration-300 flex flex-col group">
+                <div class="mb-5 sm:mb-6 border-b border-gray-100 pb-5">
+                    <h3
+                        class="text-lg sm:text-xl font-extrabold text-gray-900 mb-1.5 group-hover:text-brand-orange transition-colors">
+                        Lead Gen Website</h3>
+                    <p class="text-[10px] sm:text-xs text-gray-500 font-medium uppercase tracking-wider mb-4">Corporate
+                        Foundation</p>
+                    <div class="text-xl sm:text-2xl font-extrabold text-brand-orange">₹15k - ₹30k</div>
+                </div>
+                <div class="flex-grow">
+                    <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm text-gray-700 mb-8 font-medium">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Custom CSS & Layouts
+                        </li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> 5-10 SEO-Ready Pages
+                        </li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> WhatsApp / Lead
+                            Forms</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Speed Optimized
+                            Setup</li>
+                    </ul>
+                </div>
+                <a href="contact.html?service=basic-web"
+                    class="block w-full text-center bg-gray-50 text-gray-900 font-bold py-3.5 rounded-xl border border-gray-200 hover:bg-gray-900 hover:text-white transition-colors mt-auto text-sm sm:text-base">Consult
+                    Now</a>
+            </div>
+
+            <div
+                class="bg-white rounded-3xl border border-gray-200 p-6 sm:p-8 hover:-translate-y-2 hover:shadow-xl hover:border-brand-orange/30 transition-all duration-300 flex flex-col group relative overflow-hidden">
+                <div
+                    class="absolute top-0 right-0 w-16 h-16 bg-blue-50 rounded-bl-full -z-10 group-hover:scale-150 transition-transform">
+                </div>
+                <div class="mb-5 sm:mb-6 border-b border-gray-100 pb-5 relative z-10">
+                    <h3
+                        class="text-lg sm:text-xl font-extrabold text-gray-900 mb-1.5 group-hover:text-brand-orange transition-colors">
+                        Advanced CMS Setup</h3>
+                    <p class="text-[10px] sm:text-xs text-gray-500 font-medium uppercase tracking-wider mb-4">Content
+                        Architecture</p>
+                    <div class="text-xl sm:text-2xl font-extrabold text-brand-orange">₹20k - ₹40k</div>
+                </div>
+                <div class="flex-grow relative z-10">
+                    <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm text-gray-700 mb-8 font-medium">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> WordPress / Headless
+                            WP</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Custom Post Types
+                            (CPT)</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Client Content
+                            Sandbox</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Blog & Silo
+                            Architecture</li>
+                    </ul>
+                </div>
+                <a href="contact.html?service=wp-cms"
+                    class="block w-full text-center bg-gray-50 text-gray-900 font-bold py-3.5 rounded-xl border border-gray-200 hover:bg-gray-900 hover:text-white transition-colors mt-auto text-sm sm:text-base relative z-10">Consult
+                    Now</a>
+            </div>
+
+            <div
+                class="bg-white rounded-3xl border border-brand-orange/50 p-6 sm:p-8 hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 flex flex-col group relative shadow-lg">
+                <div class="absolute top-0 inset-x-0 h-1 bg-brand-orange"></div>
+                <div class="mb-5 sm:mb-6 border-b border-gray-100 pb-5">
+                    <h3
+                        class="text-lg sm:text-xl font-extrabold text-gray-900 mb-1.5 group-hover:text-brand-orange transition-colors">
+                        Headless E-Commerce</h3>
+                    <p class="text-[10px] sm:text-xs text-brand-orange font-bold uppercase tracking-wider mb-4">
+                        Transactions & Scaling</p>
+                    <div class="text-xl sm:text-2xl font-extrabold text-brand-orange">₹30k - ₹1 Lakh+</div>
+                </div>
+                <div class="flex-grow">
+                    <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm text-gray-700 mb-8 font-medium">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Shopify /
+                            WooCommerce API</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Custom
+                            Checkout Logic</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Inventory
+                            Sync Bridges</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Secure
+                            Payment Gateways</li>
+                    </ul>
+                </div>
+                <a href="contact.html?service=ecommerce"
+                    class="block w-full text-center bg-brand-orange text-white font-bold py-3.5 rounded-xl hover:bg-orange-600 transition-colors mt-auto shadow-md shadow-brand-orange/20 text-sm sm:text-base">Deploy
+                    Storefront</a>
+            </div>
+
+            <div
+                class="bg-gray-900 rounded-3xl border border-gray-700 p-6 sm:p-8 hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 flex flex-col group relative overflow-hidden shadow-xl">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
+                <div class="mb-5 sm:mb-6 border-b border-gray-700 pb-5 relative z-10">
+                    <h3
+                        class="text-lg sm:text-xl font-extrabold text-white mb-1.5 group-hover:text-brand-orange transition-colors">
+                        B2B SaaS / Web Apps</h3>
+                    <p class="text-[10px] sm:text-xs text-gray-400 font-medium uppercase tracking-wider mb-4">React •
+                        Next.js • Node</p>
+                    <div class="text-xl sm:text-2xl font-extrabold text-brand-orange">₹40k - ₹1.5 Lakh+</div>
+                </div>
+                <div class="flex-grow relative z-10">
+                    <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm text-gray-300 mb-8 font-medium">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Microservices
+                            Architecture</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Advanced State
+                            Management</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Custom Dashboard UIs
+                        </li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange">✓</span> Complex
+                            RESTful/GraphQL APIs</li>
+                    </ul>
+                </div>
+                <a href="contact.html?service=custom-app"
+                    class="block w-full text-center bg-white text-gray-900 font-bold py-3.5 rounded-xl hover:bg-gray-200 transition-colors mt-auto relative z-10 text-sm sm:text-base">Consult
+                    Architect</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Process Timeline -->
+    <section class="py-16 sm:py-24 px-5 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm">Execution Engine</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Our 3-Step Process</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">1. Architecture Blueprint</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">We map out the exact structural, SEO, and UI
+                        requirements before a single line of code is written.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">2. Agile Deployment</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Our senior tech leads execute the build in isolated
+                        sprint environments, guaranteeing zero downtime.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">3. Scale & Optimize</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Post-launch, we deploy algorithmic growth models
+                        and analytics caching to maximize absolute ROI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 px-5 bg-gray-50 relative border-t border-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm drop-shadow-sm">Technical
+                    Specifications</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Architecture FAQ</h2>
+            </div>
+            <div class="space-y-6">
+                <div
+                    class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">What happens when my traffic heavily scales?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">We deploy your web apps on edge networks
+                        (Vercel/AWS CloudFront) coupled with optimized CDNs. Your architecture inherently auto-scales to
+                        handle massive traffic spikes with zero latency drop or server crashes.</p>
+                </div>
+                <div
+                    class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Do you handle full-stack integrations (CRM, ERP,
+                        Payment Gateways)?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Yes. A standalone site is just a brochure. We
+                        engineer full-stack ecosystems, deploying RESTful/GraphQL bridging to perfectly synchronize your
+                        Shopify, Salesforce, legacy ERPs, and secure payment pipelines.</p>
+                </div>
+                <div
+                    class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">How do you ensure Core Web Vitals parity?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Through intense DOM refactoring and strict asset
+                        management. All images are statically generated (Next.js) or offloaded, styles are purged to
+                        minimal payloads, and JS execution is strictly deferred. This usually guarantees a 95+ score on
+                        mobile Lighthouse.</p>
+                </div>
+                <div
+                    class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Do you own the code or do we?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">100% yours. Upon final delivery, you receive all
+                        source code, repository ownership, and documentation. We enforce an NDA by default. Zero
+                        lock-in, ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-fixed"
+        style="background-image: url('images/growth.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+            <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                Ready to Engineer Your <br class="block sm:hidden"> Digital Asset?
+            </h2>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-8 md:mb-10 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                Stop relying on fragile, generic templates. Let's construct a custom-coded web application that
+                functions as an automated operational engine for your business.
+            </p>
+
+            <a href="contact.html"
+                class="group inline-flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 bg-brand-orange text-white px-6 py-3 sm:px-8 sm:py-4 rounded-3xl sm:rounded-full font-bold text-sm sm:text-base md:text-lg transition-all hover:scale-105 hover:bg-orange-500 shadow-[0_10px_30px_rgba(241,117,19,0.4)] border border-brand-orange/50 backdrop-blur-sm w-full sm:w-auto max-w-[300px] sm:max-w-none mx-auto">
+                <span>Discuss Infrastructure</span>
+                <span
+                    class="flex items-center justify-center gap-2 sm:gap-3 font-normal opacity-90 border-t sm:border-t-0 sm:border-l border-white/30 pt-2 sm:pt-0 pl-0 sm:pl-4 w-full sm:w-auto text-xl">
+                    &rarr;
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="relative bg-[#0B1120] text-slate-300 pt-24 pb-12 px-6">
+
+        <div
+            class="absolute bottom-full left-0 w-full h-[40px] md:h-[70px] bg-[url('data:image/svg+xml;utf8,%3Csvg%20viewBox=%220%200%201440%20100%22%20xmlns=%22http://www.w3.org/2000/svg%22%20preserveAspectRatio=%22none%22%3E%3Cpath%20d=%22M0,0%20C480,100%20960,100%201440,0%20L1440,100%20L0,100%20Z%22%20fill=%22%230B1120%22/%3E%3C/svg%3E')] bg-no-repeat bg-[length:100%_100%] z-10 pointer-events-none">
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 md:gap-12 mb-16 relative z-20 text-center md:text-left">
+
+            <div class="lg:col-span-4 flex flex-col items-center md:items-start">
+                <div class="mb-6 md:mb-8">
+                    <img src="images/logo.png" alt="ScaleUp IT Logo"
+                        class="h-10 md:h-12 w-auto object-contain brightness-0 invert mx-auto md:mx-0">
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-8 max-w-sm font-light mx-auto md:mx-0">
+                    Engineering high-performance digital ecosystems. We operate as a <strong>100% remote global
+                        consultancy</strong>, delivering enterprise solutions without agency overhead.
+                </p>
+                <div class="space-y-4 w-full flex flex-col items-center md:items-start">
+                    <a href="mailto:rajeshrshiv@gmail.com"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">✉️</span>
+                        rajeshrshiv@gmail.com
+                    </a>
+                    <a href="tel:+918488075196"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">📞</span>
+                        +91 8488075196
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Expertise</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+
+                    <li><a href="web-development.html" class="hover:text-brand-orange transition-colors">Website
+                            Development & Web Apps</a></li>
+                    <li><a href="digital-marketing.html" class="hover:text-brand-orange transition-colors">Algorithmic
+                            SEO & Ads</a></li>
+                    <li>
+                        <a href="ai-solutions.html"
+                            class="text-brand-orange font-semibold hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2">
+                            AI Strategy & Orchestration <span
+                                class="text-[8px] bg-brand-orange/20 border border-brand-orange/30 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                        </a>
+                    </li>
+                    <li><a href="whatsapp-automation.html" class="hover:text-brand-orange transition-colors">WhatsApp AI
+                            Automation</a></li>
+                    <li><a href="design.html" class="hover:text-brand-orange transition-colors">Premium UI/UX
+                            Branding</a>
+                    </li>
+                    <li><a href="content-creation.html" class="hover:text-brand-orange transition-colors">Video &
+                            Content Creation</a>
+                    </li>
+                    <li><a href="wp-optimization.html" class="hover:text-brand-orange transition-colors">WP Velocity
+                            Optimization</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Company</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+                    <li><a href="about.html" class="hover:text-brand-orange transition-colors">Meet the Architect</a>
+                    </li>
+                    <li><a href="portfolio.html" class="hover:text-brand-orange transition-colors">Selected Work</a>
+                    </li>
+                    <li><a href="packages.html" class="hover:text-brand-orange transition-colors">Pricing Plans</a></li>
+                    <li><a href="partners.html" class="hover:text-brand-orange transition-colors">B2B Partnerships</a>
+                    </li>
+                    <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col items-center md:items-start">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Operational Status</h4>
+
+                <div
+                    class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm shadow-inner mb-8 w-full">
+                    <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Global Distributed
+                            Team</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-4 font-light text-center md:text-left">
+                        ScaleUp IT is an India-incorporated consultancy serving clients globally via a <strong>100%
+                            remote architecture</strong>.
+                    </p>
+                    <a href="contact.html"
+                        class="text-xs font-bold text-brand-orange hover:text-white transition-colors uppercase tracking-tighter flex items-center justify-center md:justify-start gap-1 group">
+                        Initiate Strategy Call
+                        <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+
+                <h4
+                    class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-4 text-center md:text-left">
+                    Connect With Us</h4>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="https://www.linkedin.com/in/rajesh-rajpoot/" target="_blank" aria-label="LinkedIn"
+                        class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center hover:bg-[#0A66C2] hover:text-white transition-all shadow-sm">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-medium text-slate-400 relative z-20 text-center md:text-left gap-4 md:gap-0">
+
+            <p class="tracking-wide">
+                &copy; 2026 ScaleUp IT Solutions. All rights reserved.
+            </p>
+
+            <div class="flex gap-4 md:gap-6 flex-wrap justify-center md:justify-end">
+                <a href="terms.html" class="hover:text-white transition-colors">Terms and Conditions</a>
+                <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="refund.html" class="hover:text-white transition-colors">Refund Policy</a>
+                <a href="sitemap.xml" class="hover:text-white transition-colors">Sitemap</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

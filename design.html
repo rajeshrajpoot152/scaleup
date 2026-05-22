@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium UI/UX Design & Corporate Branding | ScaleUp IT</title>
+    <meta name="description" content="First impressions dictate conversions. We engineer psychological design systems, Figma UI/UX prototypes, and premium corporate brand identities.">
+    <link rel="canonical" href="https://scaleupit.com/design.html">
+    <meta property="og:title" content="Premium UI/UX Branding - ScaleUp IT Solutions">
+    <meta property="og:description"
+        content="Crafting premium brand identities and digital interfaces that engage visitors.">
+    <meta property="og:image" content="https://scaleupit.com/images/hero_bg.png">
+    <meta property="og:url" content="https://scaleupit.com/design.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+</head>
+
+<body
+    class="bg-gray-50 text-gray-800 font-sans transition-colors duration-300 leading-relaxed flex flex-col min-h-screen">
+
+    <header
+        class="bg-white/95 backdrop-blur-md text-gray-900 py-4 sticky top-0 z-50 border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="header-wrap max-w-7xl mx-auto px-5 flex items-center justify-between">
+
+            <a href="index.html" class="flex-shrink-0">
+                <img src="images/logo.png" alt="ScaleUp IT Logo" class="h-10 md:h-12 w-auto object-contain">
+            </a>
+
+            <input type="checkbox" id="menuToggle" class="sr-only">
+
+            <nav
+                class="site-nav lg:flex items-start lg:items-center lg:gap-4 xl:gap-6 font-medium text-sm ml-auto mr-8">
+                <a href="about.html" class="nav-link hover:text-brand-orange transition-colors">About Us</a>
+                <a href="portfolio.html" class="nav-link hover:text-brand-orange transition-colors">Portfolio</a>
+
+                <div class="dropdown group relative w-full lg:w-auto">
+                    <a href="services.html"
+                        class="nav-link flex items-center gap-1 hover:text-brand-orange transition-colors">
+                        Services
+                        <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </a>
+
+                    <div
+                        class="dropdown-menu absolute top-full left-0 pt-4 hidden group-hover:block w-full lg:w-80 z-50">
+                        <div
+                            class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 flex flex-col gap-1 text-slate-700 w-full">
+
+                            <a href="web-development.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Website Development & Web Apps
+                            </a>
+
+                            <a href="digital-marketing.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Algorithmic SEO & Ads
+                            </a>
+
+                            <a href="ai-solutions.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 bg-orange-50/30 rounded-lg transition-colors flex items-center justify-between text-brand-orange font-semibold">
+                                AI Strategy & Orchestration
+                                <span
+                                    class="text-[9px] bg-brand-orange/10 border border-brand-orange/20 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                            </a>
+
+                            <a href="whatsapp-automation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WhatsApp AI Automation
+                            </a>
+
+                            <a href="design.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Premium UI/UX Branding
+                            </a>
+
+                            <a href="content-creation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Video & Content Creation
+                            </a>
+
+                            <a href="wp-optimization.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WP Velocity Optimization
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <a href="packages.html" class="nav-link hover:text-brand-orange transition-colors">Pricing</a>
+                <a href="partners.html" class="nav-link hover:text-brand-orange transition-colors">Partners</a>
+                <a href="careers.html"
+                    class="nav-link flex items-center gap-1.5 hover:text-brand-orange transition-colors">
+                    Careers <span
+                        class="bg-green-100 text-green-700 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase tracking-tighter">HIRE</span>
+                </a>
+                <a href="contact.html" class="nav-link hover:text-brand-orange transition-colors">Contact Us</a>
+
+                <a href="contact.html"
+                    class="lg:hidden w-full bg-brand-orange text-white text-center py-4 rounded-xl font-bold mt-4">
+                    Book Strategy Call
+                </a>
+            </nav>
+
+            <div class="header-controls flex items-center gap-4 flex-shrink-0">
+                <a href="contact.html"
+                    class="header-cta hidden md:inline-block bg-brand-orange text-white px-6 py-2.5 rounded-xl font-bold hover:bg-orange-600 transition-all shadow-md">
+                    Book Strategy Call
+                </a>
+                <label for="menuToggle"
+                    class="hamburger-icon text-gray-900 text-3xl cursor-pointer lg:hidden block p-2">
+                    ☰
+                </label>
+            </div>
+
+        </div>
+    </header>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-brand-navy"
+        style="background-image: url('./images/design-inner.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+
+            <div
+                class="inline-flex items-center justify-center gap-2 bg-white/10 text-white border border-white/20 px-4 sm:px-5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold mb-6 shadow-md uppercase tracking-widest backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-purple-400 animate-pulse"></span>
+                Corporate Visual Identity
+            </div>
+
+            <h1
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                Premium UI/UX <br class="block sm:hidden"> & Corporate Branding
+            </h1>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-0 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                Your brand's visual equity is your most valuable asset. We craft premium brand identities,
+                high-converting digital interfaces, and flawless marketing collateral that instantly command market
+                authority.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20 px-5 max-w-7xl mx-auto -mt-8 sm:-mt-10 relative z-20">
+        <div
+            class="bg-white rounded-3xl shadow-xl border border-gray-100 p-6 sm:p-8 md:p-12 overflow-hidden relative group">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-12 items-center relative z-10">
+                <div class="space-y-5 sm:space-y-6">
+                    <p class="text-brand-orange font-bold uppercase tracking-widest text-[10px] sm:text-xs">The
+                        Perception Protocol</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight">First
+                        Impressions <br class="hidden sm:block">Dictate Conversions.</h2>
+
+                    <div class="space-y-4">
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            Users judge your business's credibility within 50 milliseconds of seeing your logo or
+                            landing on your website. Outdated or template-based design instantly triggers cognitive
+                            friction, sending high-ticket prospects straight to your competitors.
+                        </p>
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            We don't just "make things look pretty." We engineer <strong>psychological design
+                                systems</strong>. From scalable vector graphics to frictionless Figma prototypes, every
+                            single pixel, color hex, and typography scale is strategically placed to build immediate
+                            trust and drive action.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mt-4 lg:mt-0">
+                    <div
+                        class="bg-purple-50/50 rounded-2xl p-6 sm:p-8 border border-purple-100 hover:-translate-y-1 transition-transform">
+                        <div class="text-4xl sm:text-5xl font-extrabold text-purple-600 mb-2 sm:mb-3">94%</div>
+                        <h4 class="font-bold text-gray-900 mb-2 text-sm sm:text-base uppercase tracking-wider">Visual
+                            Trust</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light">Of first impressions are strictly
+                            design-related. Trust always starts visually.</p>
+                    </div>
+                    <div
+                        class="bg-brand-orange/5 rounded-2xl p-6 sm:p-8 border border-brand-orange/20 hover:-translate-y-1 transition-transform">
+                        <div class="text-4xl sm:text-5xl font-extrabold text-brand-orange mb-2 sm:mb-3">200%</div>
+                        <h4 class="font-bold text-gray-900 mb-2 text-sm sm:text-base uppercase tracking-wider">
+                            Conversion Lift</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light">A well-architected UI/UX ecosystem
+                            drastically lowers bounce rates and raises conversions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-16 sm:py-24 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2
+                    class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-4 tracking-tight">
+                    Design Architecture Units</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed font-light">Comprehensive
+                    visual infrastructure and digital asset creation for modern enterprises.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 hover:shadow-xl hover:border-brand-orange/30 transition-all duration-300 flex flex-col group">
+                    <div
+                        class="text-4xl sm:text-5xl mb-5 sm:mb-6 grayscale group-hover:grayscale-0 transition-all duration-500">
+                        🎨</div>
+                    <h3
+                        class="text-xl sm:text-2xl font-extrabold text-gray-900 mb-3 sm:mb-4 group-hover:text-brand-orange transition-colors">
+                        Corporate Identity & Logos</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-6 sm:mb-8 font-light leading-relaxed flex-grow">
+                        Your logo is the anchor of your brand. We design scalable, high-resolution vector logos and
+                        complete brand guidelines (Brand Books) that establish uniformity across all company assets.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Original
+                            Vector Concepts (AI/EPS)</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Master
+                            Brand Guidelines & Rulebooks</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Typography
+                            & Custom Color Palettes</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-brand-navy p-8 sm:p-10 rounded-3xl border border-gray-800 shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 flex flex-col group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-brand-orange/10 rounded-full blur-2xl pointer-events-none group-hover:bg-brand-orange/20 transition-all">
+                    </div>
+                    <div class="text-4xl sm:text-5xl mb-5 sm:mb-6 relative z-10">💻</div>
+                    <h3
+                        class="text-xl sm:text-2xl font-extrabold text-white mb-3 sm:mb-4 group-hover:text-brand-orange transition-colors relative z-10">
+                        UI/UX Web Interfaces</h3>
+                    <p
+                        class="text-sm sm:text-base text-gray-400 mb-6 sm:mb-8 font-light leading-relaxed flex-grow relative z-10">
+                        We wireframe and design custom digital interfaces in Figma before writing a single line of code.
+                        We map user journeys to reduce cognitive load and maximize checkout completions.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-gray-300 relative z-10">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span>
+                            High-Fidelity Figma Prototyping</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Web App &
+                            SaaS Dashboard UI</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span>
+                            Mobile-First Responsive Layouts</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 hover:shadow-xl hover:border-brand-orange/30 transition-all duration-300 flex flex-col group">
+                    <div
+                        class="text-4xl sm:text-5xl mb-5 sm:mb-6 grayscale group-hover:grayscale-0 transition-all duration-500">
+                        📊</div>
+                    <h3
+                        class="text-xl sm:text-2xl font-extrabold text-gray-900 mb-3 sm:mb-4 group-hover:text-brand-orange transition-colors">
+                        Pitch Decks & Presentations</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-6 sm:mb-8 font-light leading-relaxed flex-grow">
+                        Raising capital or closing enterprise B2B deals requires visual authority. We transform boring
+                        data into stunning, persuasive slide decks that capture investor and client attention.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Investor
+                            Pitch Decks (Seed/Series A)</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> B2B Sales
+                            & Company Profiles</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Custom
+                            Infographics & Data Viz</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 hover:shadow-xl hover:border-brand-orange/30 transition-all duration-300 flex flex-col group">
+                    <div
+                        class="text-4xl sm:text-5xl mb-5 sm:mb-6 grayscale group-hover:grayscale-0 transition-all duration-500">
+                        📄</div>
+                    <h3
+                        class="text-xl sm:text-2xl font-extrabold text-gray-900 mb-3 sm:mb-4 group-hover:text-brand-orange transition-colors">
+                        Print-Ready Collateral</h3>
+                    <p class="text-sm sm:text-base text-gray-600 mb-6 sm:mb-8 font-light leading-relaxed flex-grow">
+                        Physical touchpoints matter just as much as digital ones. We deliver stunning, print-ready
+                        mechanical files for your offline marketing needs with absolute brand consistency.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Premium
+                            Business Cards & Letterheads</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Corporate
+                            Brochures & Flyers</li>
+                        <li class="flex items-start gap-2"><span class="text-brand-orange font-bold">✓</span> Product
+                            Packaging & Merch Design</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-5">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-center text-gray-900 mb-12 sm:mb-16 tracking-tight">
+                Design Investment Tiers</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+
+                <div
+                    class="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                    <div class="text-[10px] sm:text-xs text-gray-500 font-bold uppercase tracking-widest mb-2">Startup
+                        Setup</div>
+                    <h4 class="font-extrabold text-gray-900 mb-3 text-xl sm:text-2xl">Brand Foundation</h4>
+                    <p class="text-sm text-gray-500 mb-6 font-light">Essential visual assets to launch your business
+                        professionally.</p>
+                    <div class="flex-grow">
+                        <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-gray-700 font-medium mb-8">
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Logo Design (3
+                                Concepts)</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Primary Color
+                                Palette</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Typography
+                                Selection</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Business Card
+                                Design</li>
+                        </ul>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-brand-orange mb-6">₹15k - ₹25k</div>
+                    <a href="contact.html?service=branding-basic"
+                        class="btn-brand-outline w-full py-3.5 text-center rounded-xl">Consult Designer</a>
+                </div>
+
+                <div
+                    class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-brand-navy shadow-xl flex flex-col relative transform md:-translate-y-4">
+                    <div
+                        class="absolute top-0 right-0 bg-brand-navy text-white text-[9px] sm:text-[10px] font-bold px-3 py-1 rounded-bl-xl rounded-tr-xl uppercase tracking-widest">
+                        Most Popular
+                    </div>
+                    <div
+                        class="text-[10px] sm:text-xs text-brand-orange font-bold uppercase tracking-widest mb-2 mt-2 md:mt-0">
+                        Digital Products</div>
+                    <h4 class="font-extrabold text-gray-900 mb-3 text-xl sm:text-2xl">UI/UX Ecosystem</h4>
+                    <p class="text-sm text-gray-500 mb-6 font-light">Complete interface design and prototyping before
+                        development.</p>
+                    <div class="flex-grow">
+                        <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-gray-700 font-medium mb-8">
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Figma
+                                Wireframing</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> High-Fidelity
+                                Web/App UI</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Interactive
+                                Click-Prototypes</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Developer
+                                Handoff Assets</li>
+                        </ul>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-brand-orange mb-6">₹30k - ₹60k+</div>
+                    <a href="contact.html?service=ui-ux"
+                        class="bg-brand-navy text-white w-full py-3.5 rounded-xl font-bold text-center hover:bg-gray-800 transition-colors shadow-lg">Start
+                        UI/UX Project</a>
+                </div>
+
+                <div
+                    class="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                    <div class="text-[10px] sm:text-xs text-gray-500 font-bold uppercase tracking-widest mb-2">Corporate
+                    </div>
+                    <h4 class="font-extrabold text-gray-900 mb-3 text-xl sm:text-2xl">Enterprise Rebrand</h4>
+                    <p class="text-sm text-gray-500 mb-6 font-light">A complete, ground-up overhaul of your entire
+                        company's visual identity.</p>
+                    <div class="flex-grow">
+                        <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-gray-700 font-medium mb-8">
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Extensive Logo
+                                Systems</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> 30+ Page Brand
+                                Rulebook</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Pitch Decks &
+                                Brochures</li>
+                            <li class="flex items-center gap-2"><span class="text-brand-orange">✓</span> Social Media
+                                Asset Kits</li>
+                        </ul>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-brand-orange mb-6">₹75k - ₹1.5L+</div>
+                    <a href="contact.html?service=enterprise-brand"
+                        class="btn-brand-outline w-full py-3.5 text-center rounded-xl">Discuss Rebrand</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    
+
+    <!-- Process Timeline -->
+    <section class="py-16 sm:py-24 px-5 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm">Execution Engine</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Our 3-Step Process</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">1. Architecture Blueprint</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">We map out the exact structural, SEO, and UI requirements before a single line of code is written.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">2. Agile Deployment</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Our senior tech leads execute the build in isolated sprint environments, guaranteeing zero downtime.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">3. Scale & Optimize</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Post-launch, we deploy algorithmic growth models and analytics caching to maximize absolute ROI.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 px-5 bg-white relative border-t border-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm drop-shadow-sm">Aesthetics & Strategy</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Design FAQ</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Do you use templates?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Never. Every pixel is generated from scratch in Figma based on your specific brand psychographics. We build custom UI rulebooks so that your digital identity is mathematically distinct from your competitors.</p>
+                </div>
+                
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">What is "UI/UX Ecosystem" prototyping?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Before writing any code, we map out the exact user journey. You will receive an interactive Figma link where you can literally click buttons and navigate the app logic, ensuring flawless UX architecture prior to backend development.</p>
+                </div>
+
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Do I own the source files?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Yes. Upon project completion, you receive full intellectual property handoff. This includes all scalable EPS/AI vector grids, Brand Book PDFs, and absolute editor access to the master Figma repositories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-fixed"
+        style="background-image: url('images/growth.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+
+            <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                Ready to Elevate Your <br class="block sm:hidden"> Brand Identity?
+            </h2>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-8 md:mb-10 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                Don't settle for amateur graphics. Let's engineer a unified visual ecosystem that commands market
+                respect and drives conversions from the very first click.
+            </p>
+
+            <a href="contact.html?service=branding"
+                class="group inline-flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 bg-brand-orange text-white px-6 py-3 sm:px-8 sm:py-4 rounded-3xl sm:rounded-full font-bold text-sm sm:text-base md:text-lg transition-all hover:scale-105 hover:bg-orange-500 shadow-[0_10px_30px_rgba(241,117,19,0.4)] border border-brand-orange/50 backdrop-blur-sm w-full sm:w-auto max-w-[300px] sm:max-w-none mx-auto">
+
+                <span>Start Your Design Project</span>
+
+                <span
+                    class="flex items-center justify-center gap-2 sm:gap-3 font-normal opacity-90 border-t sm:border-t-0 sm:border-l border-white/30 pt-2 sm:pt-0 pl-0 sm:pl-4 w-full sm:w-auto">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </span>
+            </a>
+
+        </div>
+    </section>
+
+    <footer class="relative bg-[#0B1120] text-slate-300 pt-24 pb-12 px-6">
+
+        <div
+            class="absolute bottom-full left-0 w-full h-[40px] md:h-[70px] bg-[url('data:image/svg+xml;utf8,%3Csvg%20viewBox=%220%200%201440%20100%22%20xmlns=%22http://www.w3.org/2000/svg%22%20preserveAspectRatio=%22none%22%3E%3Cpath%20d=%22M0,0%20C480,100%20960,100%201440,0%20L1440,100%20L0,100%20Z%22%20fill=%22%230B1120%22/%3E%3C/svg%3E')] bg-no-repeat bg-[length:100%_100%] z-10 pointer-events-none">
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 md:gap-12 mb-16 relative z-20 text-center md:text-left">
+
+            <div class="lg:col-span-4 flex flex-col items-center md:items-start">
+                <div class="mb-6 md:mb-8">
+                    <img src="images/logo.png" alt="ScaleUp IT Logo"
+                        class="h-10 md:h-12 w-auto object-contain brightness-0 invert mx-auto md:mx-0">
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-8 max-w-sm font-light mx-auto md:mx-0">
+                    Engineering high-performance digital ecosystems. We operate as a <strong>100% remote global
+                        consultancy</strong>, delivering enterprise solutions without agency overhead.
+                </p>
+                <div class="space-y-4 w-full flex flex-col items-center md:items-start">
+                    <a href="mailto:rajeshrshiv@gmail.com"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">✉️</span>
+                        rajeshrshiv@gmail.com
+                    </a>
+                    <a href="tel:+918488075196"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">📞</span>
+                        +91 8488075196
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Expertise</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+
+                    <li><a href="web-development.html" class="hover:text-brand-orange transition-colors">Website
+                            Development & Web Apps</a></li>
+                    <li><a href="digital-marketing.html" class="hover:text-brand-orange transition-colors">Algorithmic
+                            SEO & Ads</a></li>
+                    <li>
+                        <a href="ai-solutions.html"
+                            class="text-brand-orange font-semibold hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2">
+                            AI Strategy & Orchestration <span
+                                class="text-[8px] bg-brand-orange/20 border border-brand-orange/30 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                        </a>
+                    </li>
+                    <li><a href="whatsapp-automation.html" class="hover:text-brand-orange transition-colors">WhatsApp AI
+                            Automation</a></li>
+                    <li><a href="design.html" class="hover:text-brand-orange transition-colors">Premium UI/UX
+                            Branding</a>
+                    </li>
+                    <li><a href="content-creation.html" class="hover:text-brand-orange transition-colors">Video &
+                            Content Creation</a>
+                    </li>
+                    <li><a href="wp-optimization.html" class="hover:text-brand-orange transition-colors">WP Velocity
+                            Optimization</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Company</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+                    <li><a href="about.html" class="hover:text-brand-orange transition-colors">Meet the Architect</a>
+                    </li>
+                    <li><a href="portfolio.html" class="hover:text-brand-orange transition-colors">Selected Work</a>
+                    </li>
+                    <li><a href="packages.html" class="hover:text-brand-orange transition-colors">Pricing Plans</a></li>
+                    <li><a href="partners.html" class="hover:text-brand-orange transition-colors">B2B Partnerships</a>
+                    </li>
+                    <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col items-center md:items-start">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Operational Status</h4>
+
+                <div
+                    class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm shadow-inner mb-8 w-full">
+                    <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Global Distributed
+                            Team</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-4 font-light text-center md:text-left">
+                        ScaleUp IT is an India-incorporated consultancy serving clients globally via a <strong>100%
+                            remote architecture</strong>.
+                    </p>
+                    <a href="contact.html"
+                        class="text-xs font-bold text-brand-orange hover:text-white transition-colors uppercase tracking-tighter flex items-center justify-center md:justify-start gap-1 group">
+                        Initiate Strategy Call
+                        <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+
+                <h4
+                    class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-4 text-center md:text-left">
+                    Connect With Us</h4>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="https://www.linkedin.com/in/rajesh-rajpoot/" target="_blank" aria-label="LinkedIn"
+                        class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center hover:bg-[#0A66C2] hover:text-white transition-all shadow-sm">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-medium text-slate-400 relative z-20 text-center md:text-left gap-4 md:gap-0">
+
+            <p class="tracking-wide">
+                &copy; 2026 ScaleUp IT Solutions. All rights reserved.
+            </p>
+
+            <div class="flex gap-4 md:gap-6 flex-wrap justify-center md:justify-end">
+                <a href="terms.html" class="hover:text-white transition-colors">Terms and Conditions</a>
+                <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="refund.html" class="hover:text-white transition-colors">Refund Policy</a>
+                <a href="sitemap.xml" class="hover:text-white transition-colors">Sitemap</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+/* ScaleUp IT Solutions - Main CSS 2026
+  Clean, Enterprise Standard & Performance Optimized
+*/
+
+/* --- 1. Global Reset & Base Styles --- */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Premium Text Selection */
+::selection {
+  background: #f17513;
+  color: white;
+}
+
+/* Typography Polish - CRITICAL OVERRIDE */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-extrabold,
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  letter-spacing: -0.01em !important;
+  line-height: 1.2 !important;
+}
+
+p,
+.prose p,
+.prose li {
+  line-height: 1.4 !important;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw + 1rem, 4.5rem) !important;
+  line-height: 1.2 !important;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw + 1rem, 3.5rem) !important;
+  line-height: 1.2 !important;
+}
+
+/* --- Header Spacing & Mobile Logic --- */
+
+/* Desktop spacing adjustment */
+.site-nav a {
+  margin: 0 10px;
+  /* Links ke beech mein barabar space */
+}
+
+@media (max-width: 1023px) {
+
+  /* Menu initial hidden state */
+  .site-nav {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 72px;
+    /* Header height */
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 72px);
+    background: white;
+    padding: 30px 20px;
+    z-index: 100;
+    overflow-y: auto;
+  }
+
+
+  /* Checkbox logic to show menu (Fallback for NO JS) */
+  #menuToggle:checked~.site-nav,
+  .site-nav.active {
+    display: flex !important;
+  }
+
+  .site-nav a {
+    font-size: 1.25rem;
+    padding: 15px 0;
+    border-bottom: 1px solid #f3f4f6;
+    width: 100%;
+    margin: 0;
+  }
+
+  /* Mobile Dropdown fix */
+  .dropdown-menu {
+    position: static;
+    display: none;
+    /* js se handle hoga */
+    opacity: 1;
+    visibility: visible;
+    box-shadow: none;
+    padding-left: 10px;
+    /* Reduced from 20px for more width */
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .dropdown.group:hover .dropdown-menu {
+    display: block !important;
+  }
+}
+
+/* --- 3. Unified Brand Components --- */
+
+/* Brand Colors */
+.bg-brand-navy {
+  background-color: #19316d;
+}
+
+.bg-brand-orange {
+  background-color: #f17513;
+}
+
+.text-brand-orange {
+  color: #f17513;
+}
+
+/* Buttons */
+.btn-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  background-color: #f17513;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-brand:hover {
+  background-color: #19316d;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(25, 49, 109, 0.2);
+}
+
+.btn-brand-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  border: 2px solid #f17513;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  color: #f17513;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-brand-outline:hover {
+  background-color: #f17513;
+  color: white;
+}
+
+/* Badges */
+.hire-badge {
+  animation: wa-float 3s ease-in-out infinite;
+  border-radius: 9999px;
+  background-color: #dcfce7;
+  padding: 0.125rem 0.5rem;
+  font-size: 10px;
+  font-weight: 700;
+  color: #16a34a;
+  text-transform: uppercase;
+}
+
+/* --- 4. Utilities & Animations --- */
+
+/* WhatsApp Floating & Tooltip Animation */
+@keyframes wa-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+#whatsapp-floating {
+  animation: wa-float 3s ease-in-out infinite;
+}
+
+/* --- 5. Custom Components Header Button --- */
+.header-cta {
+  background-color: #f17513;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.header-cta:hover {
+  background-color: #19316d;
+}
+
+/* Footer Links Muted */
+footer a {
+  color: #9ca3af;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: #f17513;
+}

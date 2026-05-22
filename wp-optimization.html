@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress Velocity Optimization | 90+ PageSpeed | ScaleUp IT</title>
+    <meta name="description" content="Surgically refactor your WordPress render tree. We execute deep MySQL database hardening and Cloudflare edge routing to guarantee sub-second load times.">
+    <link rel="canonical" href="https://scaleupit.com/wp-optimization.html">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+</head>
+
+<body
+    class="bg-gray-50 text-gray-800 font-sans transition-colors duration-300 leading-relaxed flex flex-col min-h-screen">
+
+    <header
+        class="bg-white/95 backdrop-blur-md text-gray-900 py-4 sticky top-0 z-50 border-b border-gray-100 shadow-sm transition-all duration-300">
+        <div class="header-wrap max-w-7xl mx-auto px-5 flex items-center justify-between">
+
+            <a href="index.html" class="flex-shrink-0">
+                <img src="images/logo.png" alt="ScaleUp IT Logo" class="h-10 md:h-12 w-auto object-contain">
+            </a>
+
+            <input type="checkbox" id="menuToggle" class="sr-only">
+
+            <nav
+                class="site-nav lg:flex items-start lg:items-center lg:gap-4 xl:gap-6 font-medium text-sm ml-auto mr-8">
+                <a href="about.html" class="nav-link hover:text-brand-orange transition-colors">About Us</a>
+                <a href="portfolio.html" class="nav-link hover:text-brand-orange transition-colors">Portfolio</a>
+
+                <div class="dropdown group relative w-full lg:w-auto">
+                    <a href="services.html"
+                        class="nav-link flex items-center gap-1 hover:text-brand-orange transition-colors">
+                        Services
+                        <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </a>
+
+                    <div
+                        class="dropdown-menu absolute top-full left-0 pt-4 hidden group-hover:block w-full lg:w-80 z-50">
+                        <div
+                            class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 flex flex-col gap-1 text-slate-700 w-full">
+
+                            <a href="web-development.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Website Development & Web Apps
+                            </a>
+
+                            <a href="digital-marketing.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Algorithmic SEO & Ads
+                            </a>
+
+                            <a href="ai-solutions.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 bg-orange-50/30 rounded-lg transition-colors flex items-center justify-between text-brand-orange font-semibold">
+                                AI Strategy & Orchestration
+                                <span
+                                    class="text-[9px] bg-brand-orange/10 border border-brand-orange/20 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                            </a>
+
+                            <a href="whatsapp-automation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WhatsApp AI Automation
+                            </a>
+
+                            <a href="design.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Premium UI/UX Branding
+                            </a>
+
+                            <a href="content-creation.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                Video & Content Creation
+                            </a>
+
+                            <a href="wp-optimization.html"
+                                class="px-4 py-2.5 hover:bg-gray-50 hover:text-brand-orange rounded-lg transition-colors">
+                                WP Velocity Optimization
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <a href="packages.html" class="nav-link hover:text-brand-orange transition-colors">Pricing</a>
+                <a href="partners.html" class="nav-link hover:text-brand-orange transition-colors">Partners</a>
+                <a href="careers.html"
+                    class="nav-link flex items-center gap-1.5 hover:text-brand-orange transition-colors">
+                    Careers <span
+                        class="bg-green-100 text-green-700 text-[10px] px-1.5 py-0.5 rounded font-bold uppercase tracking-tighter">HIRE</span>
+                </a>
+                <a href="contact.html" class="nav-link hover:text-brand-orange transition-colors">Contact Us</a>
+
+                <a href="contact.html"
+                    class="lg:hidden w-full bg-brand-orange text-white text-center py-4 rounded-xl font-bold mt-4">
+                    Book Strategy Call
+                </a>
+            </nav>
+
+            <div class="header-controls flex items-center gap-4 flex-shrink-0">
+                <a href="contact.html"
+                    class="header-cta hidden md:inline-block bg-brand-orange text-white px-6 py-2.5 rounded-xl font-bold hover:bg-orange-600 transition-all shadow-md">
+                    Book Strategy Call
+                </a>
+                <label for="menuToggle"
+                    class="hamburger-icon text-gray-900 text-3xl cursor-pointer lg:hidden block p-2">
+                    ☰
+                </label>
+            </div>
+
+        </div>
+    </header>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-brand-navy"
+        style="background-image: url('./images/wp-optimization-inner.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+
+            <div
+                class="inline-flex items-center justify-center gap-2 bg-white/10 text-white border border-white/20 px-4 sm:px-5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold mb-6 shadow-md uppercase tracking-widest backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                Performance Engineering Unit
+            </div>
+
+            <h1
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                WordPress Velocity <br class="block sm:hidden"> Optimization
+            </h1>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-0 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                Installing a caching plugin won't get you a 99 PageSpeed score. We surgically refactor your WordPress
+                render tree, execute deep database MySQL hardening, and configure advanced Cloudflare edge routing to
+                guarantee elite load times.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 px-5 max-w-7xl mx-auto -mt-8 sm:-mt-10 relative z-20">
+        <div class="bg-white rounded-3xl shadow-xl border border-gray-100 p-6 sm:p-8 md:p-12 overflow-hidden relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-12 items-center relative z-10">
+                <div class="space-y-5 sm:space-y-6">
+                    <p class="text-brand-orange font-bold uppercase tracking-widest text-[10px] sm:text-xs">Revenue at
+                        Risk</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight">Slow Load
+                        Times <br class="hidden sm:block">Are Costing You Clients.</h2>
+
+                    <div class="space-y-4">
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            Google enforces <strong>Mobile-First Indexing</strong>. If your site doesn't render within
+                            2.5 seconds (LCP), your SEO organic rankings plummet, your Google Ads CPC increases (due to
+                            poor landing page experience), and up to 40% of mobile users will bounce before the hero
+                            image even loads.
+                        </p>
+                        <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+                            Most standard agencies try to mask bad code with heavy caching. We don't. We strip away
+                            unused CSS/JS, reduce the overall <strong>Document Object Model (DOM) size</strong>, and
+                            implement strict Core Web Vitals compliance directly at the server level.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mt-4 lg:mt-0">
+                    <div
+                        class="bg-gray-50 rounded-2xl p-6 sm:p-8 border border-gray-100 hover:border-brand-orange/30 transition-colors">
+                        <div class="text-4xl sm:text-5xl font-extrabold text-brand-orange mb-2 sm:mb-3">7%</div>
+                        <h4
+                            class="font-bold text-gray-900 mb-1.5 sm:mb-2 text-sm sm:text-base uppercase tracking-wider">
+                            Conversion Drop</h4>
+                        <p class="text-xs sm:text-sm text-gray-500 font-light leading-relaxed">Direct loss in sales for
+                            every single 1-second delay in your mobile load time.</p>
+                    </div>
+                    <div
+                        class="bg-brand-navy rounded-2xl p-6 sm:p-8 border border-gray-800 shadow-lg hover:-translate-y-1 transition-transform relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-cyan-400/10 rounded-full blur-xl"></div>
+                        <div class="text-4xl sm:text-5xl font-extrabold text-cyan-400 mb-2 sm:mb-3 relative z-10">90+
+                        </div>
+                        <h4
+                            class="font-bold text-white mb-1.5 sm:mb-2 text-sm sm:text-base uppercase tracking-wider relative z-10">
+                            Target Score</h4>
+                        <p class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed relative z-10">We aim
+                            exclusively for the "Green Zone" on Google Mobile PageSpeed Insights.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-5">
+            <div class="text-center mb-12 sm:mb-16">
+                <span
+                    class="text-brand-orange font-bold uppercase tracking-widest text-[10px] sm:text-xs mb-2 block">Technical
+                    Deep-Dive</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">The
+                    Refactor Protocol</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed font-light">Deep-layer
+                    architectural optimization that basic plugins simply cannot reach.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-4xl sm:text-5xl mb-5 sm:mb-6">📦</div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">Payload Reduction</h3>
+                    <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed mb-4">
+                        We identify and surgically eliminate render-blocking CSS and JavaScript that choke the browser
+                        thread.
+                    </p>
+                    <ul class="space-y-2 text-xs sm:text-sm text-gray-500 font-medium">
+                        <li><span class="text-brand-orange mr-1">✓</span> Critical CSS extraction</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> JavaScript execution deferral</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> Asset minification & combination</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-4xl sm:text-5xl mb-5 sm:mb-6">🗄️</div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">Database Hardening</h3>
+                    <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed mb-4">
+                        WordPress MySQL databases get bloated with revisions, transient data, and orphan plugin tables,
+                        crippling TTFB.
+                    </p>
+                    <ul class="space-y-2 text-xs sm:text-sm text-gray-500 font-medium">
+                        <li><span class="text-brand-orange mr-1">✓</span> Table indexing & repair</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> Orphaned meta data purging</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> Redis object caching setup</li>
+                    </ul>
+                </div>
+
+                <div
+                    class="bg-white p-8 sm:p-10 rounded-3xl border border-gray-100 shadow-sm hover:-translate-y-2 transition-all duration-300">
+                    <div class="text-4xl sm:text-5xl mb-5 sm:mb-6">🌐</div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 sm:mb-4">Edge Distribution</h3>
+                    <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed mb-4">
+                        We configure advanced CDN routing rules to serve your site's heavy assets from the server
+                        physically closest to your user.
+                    </p>
+                    <ul class="space-y-2 text-xs sm:text-sm text-gray-500 font-medium">
+                        <li><span class="text-brand-orange mr-1">✓</span> Cloudflare / Bunny CDN config</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> Next-Gen Image conversion (WebP)</li>
+                        <li><span class="text-brand-orange mr-1">✓</span> Edge caching & Worker rules</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 w-full overflow-hidden bg-white relative border-b border-gray-100">
+        <div class="absolute inset-0 z-0">
+            <div
+                class="absolute top-0 right-0 w-[300px] h-[300px] sm:w-[600px] sm:h-[600px] bg-brand-orange/5 rounded-full blur-[80px] sm:blur-[120px] pointer-events-none">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[300px] h-[300px] sm:w-[600px] sm:h-[600px] bg-cyan-600/5 rounded-full blur-[80px] sm:blur-[120px] pointer-events-none">
+            </div>
+            <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-transparent via-gray-50/50 to-transparent">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-5 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
+
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 bg-brand-orange/10 text-brand-orange border border-brand-orange/20 px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[9px] sm:text-[10px] font-bold mb-5 sm:mb-6 uppercase tracking-[0.2em]">
+                        Performance Protocol
+                    </div>
+                    <h2
+                        class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mb-4 sm:mb-6 leading-tight tracking-tight">
+                        Ready for a <br class="hidden sm:block"><span
+                            class="text-brand-orange text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-orange-400">Technical
+                            Audit?</span>
+                    </h2>
+                    <p
+                        class="text-sm sm:text-base text-gray-600 font-light mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Let our backend architects analyze your current infrastructure. We will provide a surgical,
+                        line-by-line report on your <strong>Largest Contentful Paint (LCP)</strong> and
+                        <strong>Cumulative Layout Shift (CLS)</strong> bottlenecks. Stop guessing with plugins, start
+                        measuring metrics.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                        <a href="contact.html?service=speed"
+                            class="btn-brand px-8 sm:px-10 py-3.5 sm:py-4 text-base sm:text-lg shadow-[0_10px_20px_rgba(241,117,19,0.3)] w-full sm:w-auto">
+                            Inquire Velocity Unit
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:w-5/12 w-full max-w-md mx-auto lg:mx-0">
+                    <div
+                        class="bg-white border-2 border-brand-navy p-8 sm:p-10 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.1)] relative overflow-hidden group hover:-translate-y-1 transition-all duration-300">
+
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-transparent via-gray-50 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000">
+                        </div>
+
+                        <div class="relative z-10 text-center">
+                            <div
+                                class="absolute top-0 right-0 bg-brand-navy text-white text-[9px] sm:text-[10px] font-bold px-4 py-1.5 rounded-bl-2xl rounded-tr-xl uppercase tracking-widest -mt-8 -mr-8 sm:-mr-10 sm:-mt-10 md:-mr-12 md:-mt-12 z-20 shadow-md">
+                                Audit + Deploy
+                            </div>
+
+                            <div
+                                class="text-[9px] sm:text-[10px] text-gray-500 font-bold uppercase tracking-widest mb-3 sm:mb-4 mt-4 md:mt-2">
+                                Optimization Deployment</div>
+
+                            <div class="flex items-center justify-center gap-1.5 sm:gap-2 mb-1 sm:mb-2">
+                                <span class="text-gray-400 text-lg sm:text-xl font-light">₹</span>
+                                <span
+                                    class="text-4xl sm:text-5xl md:text-6xl font-black text-gray-900 tracking-tighter">10k</span>
+                            </div>
+                            <div class="text-brand-orange font-bold text-xs sm:text-sm mb-6 sm:mb-8">to ₹25k / Fixed
+                                One-Time</div>
+
+                            <div class="space-y-3 sm:space-y-4 mb-8 sm:mb-10 text-left max-w-[280px] mx-auto">
+                                <div class="flex items-start gap-3 text-xs sm:text-sm text-gray-700 font-medium">
+                                    <span class="text-brand-orange font-bold mt-0.5">✓</span> Full Render-Tree
+                                    Refactoring
+                                </div>
+                                <div class="flex items-start gap-3 text-xs sm:text-sm text-gray-700 font-medium">
+                                    <span class="text-brand-orange font-bold mt-0.5">✓</span> Database SQL Hardening
+                                </div>
+                                <div class="flex items-start gap-3 text-xs sm:text-sm text-gray-700 font-medium">
+                                    <span class="text-brand-orange font-bold mt-0.5">✓</span> Core Web Vitals Pass
+                                    Guarantee
+                                </div>
+                                <div class="flex items-start gap-3 text-xs sm:text-sm text-gray-700 font-medium">
+                                    <span class="text-brand-orange font-bold mt-0.5">✓</span> Post-Deployment SEO Ping
+                                </div>
+                            </div>
+
+                            <p
+                                class="text-[8px] sm:text-[9px] text-gray-400 italic uppercase tracking-wider leading-relaxed">
+                                Final quote depends on site complexity & current plugin bloat.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    
+
+    <!-- Process Timeline -->
+    <section class="py-16 sm:py-24 px-5 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm">Execution Engine</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Our 3-Step Process</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">1. Architecture Blueprint</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">We map out the exact structural, SEO, and UI requirements before a single line of code is written.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">2. Agile Deployment</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Our senior tech leads execute the build in isolated sprint environments, guaranteeing zero downtime.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 relative group overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gray-200 group-hover:bg-brand-orange transition-colors"></div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">3. Scale & Optimize</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Post-launch, we deploy algorithmic growth models and analytics caching to maximize absolute ROI.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-24 px-5 bg-white relative border-t border-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-brand-orange font-bold uppercase tracking-widest mb-2 text-sm drop-shadow-sm">Technical Review</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight">Velocity FAQ</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Why are my competitors faster than me?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">Most generic WordPress builds rely heavily on bloated visual builders (like Elementor) and unoptimized themes. Your competitors are likely utilizing headless architectures, server-side caching (Redis), and extracting critical CSS to render their First Contentful Paint (FCP) instantly.</p>
+                </div>
+                
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Does caching fix bad code?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">No. Caching plugins merely mask the symptoms. A heavy DOM tree will still fail Core Web Vitals on mobile devices. We prioritize reducing payload sizes, deferring JavaScript logic, and removing unnecessary SQL queries directly.</p>
+                </div>
+
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6 md:p-8 hover:border-brand-orange/30 transition-colors">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Is it safe to refactor my live database?</h3>
+                    <p class="text-gray-600 leading-relaxed font-light">We never optimize blindly. Our engineers duplicate your entire production environment to a staging server, apply aggressive SQL query reduction and index repair, and perform rigorous unit testing before migrating the speed yields back to live.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section
+        class="pt-16 pb-24 md:pt-20 md:pb-32 px-5 relative overflow-hidden bg-cover bg-center bg-no-repeat bg-fixed"
+        style="background-image: url('images/growth.png');">
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#19316d]/70 via-[#19316d]/70 to-[#19316d]/70 z-0"></div>
+
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-black/30 rounded-full blur-[80px] md:blur-[100px] pointer-events-none z-0">
+        </div>
+
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+
+            <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-4 md:mb-5 leading-tight tracking-tight drop-shadow-lg">
+                Ready to Maximize Your <br class="block sm:hidden"> Site Speed?
+            </h2>
+
+            <p
+                class="text-sm sm:text-base md:text-lg text-gray-200 mb-8 md:mb-10 font-light leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                Stop losing ad spend and organic traffic to slow load times. Let our velocity engineers optimize your
+                WordPress infrastructure for elite, sub-second performance.
+            </p>
+
+            <a href="contact.html?service=speed"
+                class="group inline-flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 bg-brand-orange text-white px-6 py-3 sm:px-8 sm:py-4 rounded-3xl sm:rounded-full font-bold text-sm sm:text-base md:text-lg transition-all hover:scale-105 hover:bg-orange-500 shadow-[0_10px_30px_rgba(241,117,19,0.4)] border border-brand-orange/50 backdrop-blur-sm w-full sm:w-auto max-w-[300px] sm:max-w-none mx-auto">
+
+                <span>Initiate Speed Optimization</span>
+
+                <span
+                    class="flex items-center justify-center gap-2 sm:gap-3 font-normal opacity-90 border-t sm:border-t-0 sm:border-l border-white/30 pt-2 sm:pt-0 pl-0 sm:pl-4 w-full sm:w-auto text-xl">
+                    &rarr;
+                </span>
+            </a>
+
+        </div>
+    </section>
+
+    <footer class="relative bg-[#0B1120] text-slate-300 pt-24 pb-12 px-6">
+
+        <div
+            class="absolute bottom-full left-0 w-full h-[40px] md:h-[70px] bg-[url('data:image/svg+xml;utf8,%3Csvg%20viewBox=%220%200%201440%20100%22%20xmlns=%22http://www.w3.org/2000/svg%22%20preserveAspectRatio=%22none%22%3E%3Cpath%20d=%22M0,0%20C480,100%20960,100%201440,0%20L1440,100%20L0,100%20Z%22%20fill=%22%230B1120%22/%3E%3C/svg%3E')] bg-no-repeat bg-[length:100%_100%] z-10 pointer-events-none">
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 md:gap-12 mb-16 relative z-20 text-center md:text-left">
+
+            <div class="lg:col-span-4 flex flex-col items-center md:items-start">
+                <div class="mb-6 md:mb-8">
+                    <img src="images/logo.png" alt="ScaleUp IT Logo"
+                        class="h-10 md:h-12 w-auto object-contain brightness-0 invert mx-auto md:mx-0">
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-8 max-w-sm font-light mx-auto md:mx-0">
+                    Engineering high-performance digital ecosystems. We operate as a <strong>100% remote global
+                        consultancy</strong>, delivering enterprise solutions without agency overhead.
+                </p>
+                <div class="space-y-4 w-full flex flex-col items-center md:items-start">
+                    <a href="mailto:rajeshrshiv@gmail.com"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">✉️</span>
+                        rajeshrshiv@gmail.com
+                    </a>
+                    <a href="tel:+918488075196"
+                        class="flex items-center justify-center md:justify-start gap-3 text-sm font-medium hover:text-brand-orange transition-colors">
+                        <span class="w-8 h-8 rounded-lg bg-slate-800 flex items-center justify-center text-xs">📞</span>
+                        +91 8488075196
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Expertise</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+
+                    <li><a href="web-development.html" class="hover:text-brand-orange transition-colors">Website
+                            Development & Web Apps</a></li>
+                    <li><a href="digital-marketing.html" class="hover:text-brand-orange transition-colors">Algorithmic
+                            SEO & Ads</a></li>
+                    <li>
+                        <a href="ai-solutions.html"
+                            class="text-brand-orange font-semibold hover:text-white transition-colors flex items-center justify-center md:justify-start gap-2">
+                            AI Strategy & Orchestration <span
+                                class="text-[8px] bg-brand-orange/20 border border-brand-orange/30 px-1.5 py-0.5 rounded tracking-tighter">NEW</span>
+                        </a>
+                    </li>
+                    <li><a href="whatsapp-automation.html" class="hover:text-brand-orange transition-colors">WhatsApp AI
+                            Automation</a></li>
+                    <li><a href="design.html" class="hover:text-brand-orange transition-colors">Premium UI/UX
+                            Branding</a>
+                    </li>
+                    <li><a href="content-creation.html" class="hover:text-brand-orange transition-colors">Video &
+                            Content Creation</a>
+                    </li>
+                    <li><a href="wp-optimization.html" class="hover:text-brand-orange transition-colors">WP Velocity
+                            Optimization</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Company</h4>
+                <ul class="space-y-4 text-sm font-light flex flex-col items-center md:items-start">
+                    <li><a href="about.html" class="hover:text-brand-orange transition-colors">Meet the Architect</a>
+                    </li>
+                    <li><a href="portfolio.html" class="hover:text-brand-orange transition-colors">Selected Work</a>
+                    </li>
+                    <li><a href="packages.html" class="hover:text-brand-orange transition-colors">Pricing Plans</a></li>
+                    <li><a href="partners.html" class="hover:text-brand-orange transition-colors">B2B Partnerships</a>
+                    </li>
+                    <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col items-center md:items-start">
+                <h4
+                    class="text-xs font-bold uppercase tracking-widest text-white mb-6 md:mb-8 border-b-2 border-brand-orange md:border-b-0 md:border-l-2 md:pl-4 pb-2 md:pb-0 inline-block md:block">
+                    Operational Status</h4>
+
+                <div
+                    class="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 backdrop-blur-sm shadow-inner mb-8 w-full">
+                    <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                        </span>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Global Distributed
+                            Team</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-4 font-light text-center md:text-left">
+                        ScaleUp IT is an India-incorporated consultancy serving clients globally via a <strong>100%
+                            remote architecture</strong>.
+                    </p>
+                    <a href="contact.html"
+                        class="text-xs font-bold text-brand-orange hover:text-white transition-colors uppercase tracking-tighter flex items-center justify-center md:justify-start gap-1 group">
+                        Initiate Strategy Call
+                        <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+
+                <h4
+                    class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-4 text-center md:text-left">
+                    Connect With Us</h4>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="https://www.linkedin.com/in/rajesh-rajpoot/" target="_blank" aria-label="LinkedIn"
+                        class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center hover:bg-[#0A66C2] hover:text-white transition-all shadow-sm">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-medium text-slate-400 relative z-20 text-center md:text-left gap-4 md:gap-0">
+
+            <p class="tracking-wide">
+                &copy; 2026 ScaleUp IT Solutions. All rights reserved.
+            </p>
+
+            <div class="flex gap-4 md:gap-6 flex-wrap justify-center md:justify-end">
+                <a href="terms.html" class="hover:text-white transition-colors">Terms and Conditions</a>
+                <a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="refund.html" class="hover:text-white transition-colors">Refund Policy</a>
+                <a href="sitemap.xml" class="hover:text-white transition-colors">Sitemap</a>
+            </div>
+
+        </div>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
